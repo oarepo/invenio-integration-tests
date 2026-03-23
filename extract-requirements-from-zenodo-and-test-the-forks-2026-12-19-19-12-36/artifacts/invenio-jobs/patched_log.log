@@ -1,0 +1,576 @@
+ Image opensearchproject/opensearch:2.19.7 Pulling 
+ Image rabbitmq:3-management Pulling 
+ Image postgres:18 Pulling 
+ Image redis:7 Pulling 
+ d686b50ce172 Pulling fs layer 0B
+ efa05c660812 Pulling fs layer 0B
+ 5e1c03b67a78 Pulling fs layer 0B
+ 14e6209d5fa8 Pulling fs layer 0B
+ f4e7f62f4b80 Pulling fs layer 0B
+ 7084ac8f4ab6 Pulling fs layer 0B
+ 3fadc669ef11 Pulling fs layer 0B
+ 20043066d3d5 Pulling fs layer 0B
+ beb0d870d438 Pulling fs layer 0B
+ d63c4408fdb7 Pulling fs layer 0B
+ 873803346d99 Pulling fs layer 0B
+ b6c4ca832db2 Pulling fs layer 0B
+ 1722ddc50835 Pulling fs layer 0B
+ ada86e5bad4b Pulling fs layer 0B
+ 88fd012a6f18 Pulling fs layer 0B
+ 95e67d9a68c4 Pulling fs layer 0B
+ a71e8e796aa0 Pulling fs layer 0B
+ cbdfa47d949d Pulling fs layer 0B
+ 88d96af4dbb1 Pulling fs layer 0B
+ df96906c2f7d Pulling fs layer 0B
+ 387ca713888d Pulling fs layer 0B
+ 9c1f5d46005a Pulling fs layer 0B
+ b45ac39da3c5 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ b14c48cb507d Pulling fs layer 0B
+ ba911e142be4 Pulling fs layer 0B
+ 7763bb854b64 Pulling fs layer 0B
+ f777f604962b Pulling fs layer 0B
+ 11c592228529 Pulling fs layer 0B
+ 339b06beacc7 Pulling fs layer 0B
+ 4f533ded4139 Pulling fs layer 0B
+ 215dba4cc13a Pulling fs layer 0B
+ 98b209074117 Pulling fs layer 0B
+ 12ad6027c75f Pulling fs layer 0B
+ fc82f9a1a85f Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ 873803346d99 Downloading 1.049MB
+ 7084ac8f4ab6 Downloading 2.097MB
+ 4f4fb700ef54 Already exists 0B
+ beb0d870d438 Download complete 0B
+ d686b50ce172 Downloading 1.049MB
+ 3fadc669ef11 Downloading 2.097MB
+ 20043066d3d5 Downloading 1.049MB
+ b6c4ca832db2 Download complete 0B
+ 1722ddc50835 Download complete 0B
+ efa05c660812 Download complete 0B
+ d63c4408fdb7 Downloading 1.049MB
+ 4f4fb700ef54 Already exists 0B
+ 339b06beacc7 Downloading 597B
+ df96906c2f7d Download complete 0B
+ 5e1c03b67a78 Download complete 0B
+ 14e6209d5fa8 Download complete 0B
+ 88d96af4dbb1 Download complete 0B
+ f4e7f62f4b80 Download complete 0B
+ 387ca713888d Download complete 0B
+ 9c1f5d46005a Download complete 0B
+ 11c592228529 Downloading 1.049MB
+ 16ef6b12768c Downloading 1.049MB
+ ada86e5bad4b Downloading 5.243MB
+ b45ac39da3c5 Download complete 0B
+ b14c48cb507d Downloading 5.243MB
+ 2421cef28c0d Download complete 0B
+ 6bfeadd4b680 Downloading 1.049MB
+ ba911e142be4 Download complete 0B
+ 339b06beacc7 Download complete 0B
+ 7084ac8f4ab6 Download complete 0B
+ 4f533ded4139 Downloading 4.194MB
+ d686b50ce172 Downloading 6.291MB
+ 3fadc669ef11 Downloading 7.34MB
+ 20043066d3d5 Downloading 5.243MB
+ d63c4408fdb7 Downloading 6.291MB
+ 7763bb854b64 Download complete 0B
+ 215dba4cc13a Download complete 0B
+ 7ec4c696b8bb Download complete 0B
+ 873803346d99 Download complete 0B
+ 98b209074117 Download complete 0B
+ 12ad6027c75f Downloading 4.194MB
+ 88fd012a6f18 Download complete 0B
+ a71e8e796aa0 Downloading 3.146MB
+ 95e67d9a68c4 Downloading 5.243MB
+ cbdfa47d949d Downloading 5.243MB
+ fc82f9a1a85f Download complete 0B
+ b5889e1d2257 Download complete 0B
+ 12ad6027c75f Downloading 9.437MB
+ 11c592228529 Download complete 0B
+ b14c48cb507d Downloading 10.49MB
+ f777f604962b Downloading 2.097MB
+ a71e8e796aa0 Download complete 0B
+ 95e67d9a68c4 Downloading 10.49MB
+ d2232ac1021a Download complete 0B
+ 4f533ded4139 Downloading 10.49MB
+ 16ef6b12768c Download complete 0B
+ d686b50ce172 Downloading 12.47MB
+ 3fadc669ef11 Downloading 13.63MB
+ 20043066d3d5 Downloading 11.53MB
+ d63c4408fdb7 Downloading 11.53MB
+ cbdfa47d949d Download complete 0B
+ ada86e5bad4b Downloading 10.49MB
+ 6bfeadd4b680 Downloading 5.243MB
+ f777f604962b Downloading 8.389MB
+ b14c48cb507d Downloading 18.87MB
+ 4f533ded4139 Downloading 17.83MB
+ 12ad6027c75f Downloading 15.36MB
+ d686b50ce172 Download complete 0B
+ 3fadc669ef11 Downloading 22.02MB
+ 20043066d3d5 Downloading 19.92MB
+ d63c4408fdb7 Downloading 18.87MB
+ 6bfeadd4b680 Download complete 0B
+ 95e67d9a68c4 Downloading 17.83MB
+ ada86e5bad4b Downloading 18.87MB
+ f777f604962b Downloading 18.87MB
+ b14c48cb507d Downloading 28.31MB
+ 95e67d9a68c4 Downloading 28.31MB
+ ada86e5bad4b Downloading 28.31MB
+ 3fadc669ef11 Downloading 31.46MB
+ 20043066d3d5 Downloading 29.72MB
+ 12ad6027c75f Download complete 0B
+ 4f533ded4139 Downloading 28.25MB
+ d63c4408fdb7 Download complete 0B
+ f777f604962b Downloading 27.26MB
+ b14c48cb507d Downloading 36.7MB
+ 3fadc669ef11 Downloading 38.8MB
+ 95e67d9a68c4 Download complete 0B
+ ada86e5bad4b Downloading 35.65MB
+ 4f533ded4139 Download complete 0B
+ 20043066d3d5 Download complete 0B
+ 4f533ded4139 Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ 20043066d3d5 Extracting 1B
+ ada86e5bad4b Downloading 48.23MB
+ f777f604962b Downloading 35.65MB
+ b14c48cb507d Downloading 50.33MB
+ 3fadc669ef11 Download complete 0B
+ 4f533ded4139 Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ 20043066d3d5 Extracting 1B
+ ada86e5bad4b Downloading 62.91MB
+ b14c48cb507d Download complete 0B
+ f777f604962b Downloading 50.33MB
+ 4f533ded4139 Extracting 1B
+ b14c48cb507d Extracting 1B
+ 20043066d3d5 Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ ada86e5bad4b Downloading 79.69MB
+ f777f604962b Downloading 59.77MB
+ b14c48cb507d Extracting 1B
+ 4f533ded4139 Extracting 1B
+ 20043066d3d5 Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ ada86e5bad4b Downloading 93.32MB
+ f777f604962b Downloading 71.3MB
+ b14c48cb507d Extracting 1B
+ 4f533ded4139 Extracting 1B
+ 20043066d3d5 Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ f777f604962b Downloading 88.08MB
+ ada86e5bad4b Downloading 102.8MB
+ 4f533ded4139 Extracting 1B
+ b14c48cb507d Extracting 1B
+ 20043066d3d5 Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ f777f604962b Downloading 99.61MB
+ ada86e5bad4b Downloading 113.2MB
+ b14c48cb507d Extracting 1B
+ 4f533ded4139 Extracting 1B
+ 20043066d3d5 Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ f777f604962b Downloading 115.3MB
+ ada86e5bad4b Downloading 121.4MB
+ b14c48cb507d Extracting 1B
+ 4f533ded4139 Extracting 1B
+ 20043066d3d5 Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ f777f604962b Downloading 129MB
+ ada86e5bad4b Download complete 0B
+ b14c48cb507d Extracting 1B
+ 4f533ded4139 Extracting 1B
+ 20043066d3d5 Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ f777f604962b Downloading 134.2MB
+ 4f533ded4139 Extracting 1B
+ b14c48cb507d Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ 20043066d3d5 Extracting 1B
+ f777f604962b Downloading 151MB
+ 4f533ded4139 Extracting 1B
+ b14c48cb507d Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ 20043066d3d5 Extracting 1B
+ f777f604962b Downloading 163.6MB
+ b14c48cb507d Extracting 1B
+ 4f533ded4139 Extracting 2B
+ 20043066d3d5 Extracting 2B
+ 95e67d9a68c4 Extracting 2B
+ f777f604962b Downloading 166.7MB
+ b14c48cb507d Extracting 1B
+ 4f533ded4139 Extracting 2B
+ 95e67d9a68c4 Pull complete 0B
+ 20043066d3d5 Pull complete 0B
+ f777f604962b Downloading 183.5MB
+ 88d96af4dbb1 Pull complete 0B
+ 215dba4cc13a Pull complete 0B
+ 98b209074117 Pull complete 0B
+ 12ad6027c75f Extracting 1B
+ 4f533ded4139 Pull complete 0B
+ a71e8e796aa0 Extracting 1B
+ b14c48cb507d Extracting 2B
+ 3fadc669ef11 Extracting 1B
+ f777f604962b Downloading 192.9MB
+ 12ad6027c75f Extracting 1B
+ b14c48cb507d Extracting 2B
+ a71e8e796aa0 Extracting 1B
+ 3fadc669ef11 Extracting 1B
+ f777f604962b Downloading 200.3MB
+ 12ad6027c75f Extracting 1B
+ b14c48cb507d Extracting 2B
+ 3fadc669ef11 Extracting 1B
+ 88fd012a6f18 Pull complete 0B
+ a71e8e796aa0 Pull complete 0B
+ cbdfa47d949d Extracting 1B
+ f777f604962b Downloading 213.9MB
+ 12ad6027c75f Extracting 1B
+ b14c48cb507d Extracting 2B
+ cbdfa47d949d Extracting 1B
+ 3fadc669ef11 Extracting 1B
+ f777f604962b Downloading 223.3MB
+ 4f4fb700ef54 Pull complete 0B
+ 339b06beacc7 Pull complete 0B
+ fc82f9a1a85f Pull complete 0B
+ 12ad6027c75f Pull complete 0B
+ b14c48cb507d Extracting 2B
+ cbdfa47d949d Extracting 1B
+ 3fadc669ef11 Extracting 1B
+ Image redis:7 Pulled 
+ f777f604962b Downloading 232.8MB
+ b14c48cb507d Extracting 2B
+ cbdfa47d949d Pull complete 0B
+ 3fadc669ef11 Extracting 1B
+ f777f604962b Downloading 239.1MB
+ 387ca713888d Pull complete 0B
+ 9c1f5d46005a Pull complete 0B
+ 873803346d99 Pull complete 0B
+ b14c48cb507d Extracting 2B
+ 3fadc669ef11 Extracting 1B
+ f777f604962b Downloading 251.7MB
+ ada86e5bad4b Extracting 1B
+ b14c48cb507d Extracting 2B
+ 3fadc669ef11 Extracting 1B
+ f777f604962b Downloading 263.2MB
+ ada86e5bad4b Extracting 1B
+ b14c48cb507d Extracting 2B
+ 3fadc669ef11 Pull complete 0B
+ f777f604962b Downloading 267.4MB
+ ada86e5bad4b Extracting 1B
+ b14c48cb507d Extracting 2B
+ 7084ac8f4ab6 Extracting 1B
+ f777f604962b Downloading 283.1MB
+ 11c592228529 Extracting 1B
+ ada86e5bad4b Extracting 1B
+ b14c48cb507d Pull complete 0B
+ 7084ac8f4ab6 Pull complete 0B
+ f777f604962b Downloading 293.6MB
+ beb0d870d438 Pull complete 0B
+ ada86e5bad4b Extracting 1B
+ 11c592228529 Extracting 1B
+ d63c4408fdb7 Extracting 1B
+ f777f604962b Downloading 300.9MB
+ b45ac39da3c5 Extracting 1B
+ ada86e5bad4b Extracting 1B
+ 11c592228529 Pull complete 0B
+ d63c4408fdb7 Extracting 1B
+ f777f604962b Downloading 312.5MB
+ b45ac39da3c5 Pull complete 0B
+ ada86e5bad4b Extracting 1B
+ d63c4408fdb7 Extracting 1B
+ f777f604962b Downloading 318.8MB
+ efa05c660812 Pull complete 0B
+ f4e7f62f4b80 Pull complete 0B
+ ada86e5bad4b Extracting 1B
+ d63c4408fdb7 Pull complete 0B
+ f777f604962b Downloading 333.4MB
+ 5e1c03b67a78 Pull complete 0B
+ 14e6209d5fa8 Pull complete 0B
+ d686b50ce172 Extracting 1B
+ ada86e5bad4b Extracting 1B
+ f777f604962b Downloading 335.5MB
+ d686b50ce172 Extracting 1B
+ ada86e5bad4b Extracting 1B
+ d686b50ce172 Pull complete 0B
+ Image rabbitmq:3-management Pulled 
+ f777f604962b Downloading 353.4MB
+ ada86e5bad4b Extracting 2B
+ f777f604962b Downloading 362.8MB
+ ada86e5bad4b Extracting 2B
+ f777f604962b Downloading 368.1MB
+ ada86e5bad4b Extracting 2B
+ f777f604962b Downloading 383.8MB
+ ada86e5bad4b Extracting 2B
+ f777f604962b Downloading 393.2MB
+ ada86e5bad4b Extracting 2B
+ f777f604962b Downloading 401.6MB
+ ada86e5bad4b Extracting 2B
+ f777f604962b Downloading 410MB
+ ada86e5bad4b Extracting 2B
+ f777f604962b Downloading 419.4MB
+ ada86e5bad4b Extracting 2B
+ f777f604962b Downloading 429.9MB
+ ada86e5bad4b Extracting 2B
+ f777f604962b Downloading 435.2MB
+ b6c4ca832db2 Extracting 1B
+ ada86e5bad4b Pull complete 0B
+ f777f604962b Downloading 443.5MB
+ b6c4ca832db2 Pull complete 0B
+ 1722ddc50835 Pull complete 0B
+ df96906c2f7d Pull complete 0B
+ Image postgres:18 Pulled 
+ f777f604962b Downloading 454MB
+ f777f604962b Downloading 468.7MB
+ f777f604962b Downloading 483.4MB
+ f777f604962b Downloading 493.9MB
+ f777f604962b Downloading 502.3MB
+ f777f604962b Downloading 509.6MB
+ f777f604962b Downloading 520.1MB
+ f777f604962b Downloading 533.7MB
+ f777f604962b Downloading 535.8MB
+ f777f604962b Downloading 553.6MB
+ f777f604962b Downloading 559.9MB
+ f777f604962b Downloading 569.4MB
+ f777f604962b Downloading 582MB
+ f777f604962b Downloading 593.5MB
+ f777f604962b Downloading 602.9MB
+ f777f604962b Downloading 604MB
+ f777f604962b Downloading 621.8MB
+ f777f604962b Downloading 633.3MB
+ f777f604962b Downloading 636.5MB
+ f777f604962b Downloading 653.3MB
+ f777f604962b Downloading 663.7MB
+ f777f604962b Downloading 670MB
+ f777f604962b Downloading 680.5MB
+ f777f604962b Downloading 693.1MB
+ f777f604962b Downloading 703.6MB
+ f777f604962b Downloading 710.9MB
+ f777f604962b Downloading 723.5MB
+ f777f604962b Downloading 733MB
+ f777f604962b Downloading 737.1MB
+ f777f604962b Downloading 752.9MB
+ f777f604962b Downloading 763.4MB
+ f777f604962b Downloading 770.7MB
+ f777f604962b Downloading 783.3MB
+ f777f604962b Downloading 793.8MB
+ f777f604962b Downloading 803.2MB
+ f777f604962b Downloading 805.3MB
+ f777f604962b Downloading 813.7MB
+ f777f604962b Downloading 826.3MB
+ f777f604962b Downloading 836.8MB
+ f777f604962b Downloading 842MB
+ f777f604962b Downloading 854.6MB
+ f777f604962b Downloading 864MB
+ f777f604962b Downloading 871.4MB
+ f777f604962b Downloading 889.2MB
+ f777f604962b Downloading 903.9MB
+ f777f604962b Downloading 909.1MB
+ f777f604962b Downloading 923.8MB
+ f777f604962b Downloading 933.2MB
+ f777f604962b Downloading 938.5MB
+ f777f604962b Downloading 945.8MB
+ f777f604962b Downloading 959.4MB
+ f777f604962b Downloading 972MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Download complete 0B
+ f777f604962b Extracting 1B
+ f777f604962b Extracting 1B
+ f777f604962b Extracting 1B
+ f777f604962b Extracting 1B
+ f777f604962b Extracting 1B
+ f777f604962b Extracting 1B
+ f777f604962b Extracting 1B
+ f777f604962b Extracting 1B
+ f777f604962b Extracting 1B
+ f777f604962b Extracting 1B
+ f777f604962b Extracting 1B
+ f777f604962b Extracting 2B
+ f777f604962b Extracting 2B
+ f777f604962b Extracting 2B
+ f777f604962b Extracting 2B
+ f777f604962b Extracting 2B
+ f777f604962b Extracting 2B
+ f777f604962b Extracting 2B
+ f777f604962b Extracting 2B
+ f777f604962b Extracting 2B
+ f777f604962b Extracting 2B
+ f777f604962b Extracting 3B
+ f777f604962b Extracting 3B
+ f777f604962b Extracting 3B
+ f777f604962b Extracting 3B
+ f777f604962b Extracting 3B
+ f777f604962b Extracting 3B
+ f777f604962b Extracting 3B
+ f777f604962b Extracting 3B
+ f777f604962b Extracting 3B
+ f777f604962b Extracting 3B
+ f777f604962b Extracting 4B
+ f777f604962b Extracting 4B
+ f777f604962b Extracting 4B
+ f777f604962b Extracting 4B
+ f777f604962b Extracting 4B
+ f777f604962b Extracting 4B
+ f777f604962b Extracting 4B
+ f777f604962b Extracting 4B
+ f777f604962b Extracting 4B
+ f777f604962b Extracting 5B
+ f777f604962b Extracting 5B
+ f777f604962b Extracting 5B
+ f777f604962b Extracting 5B
+ f777f604962b Extracting 5B
+ f777f604962b Extracting 5B
+ 4f4fb700ef54 Pull complete 0B
+ ba911e142be4 Extracting 1B
+ f777f604962b Pull complete 0B
+ ba911e142be4 Pull complete 0B
+ 7763bb854b64 Pull complete 0B
+ Image opensearchproject/opensearch:2.19.7 Pulled 
+ Network docker_services_cli_default Creating 
+ Network docker_services_cli_default Created 
+ Container docker_services_cli-postgresql-1 Creating 
+ Container docker_services_cli-redis-1 Creating 
+ Container docker_services_cli-rabbitmq-1 Creating 
+ Container docker_services_cli-opensearch-1 Creating 
+ Container docker_services_cli-opensearch-1 Created 
+ Container docker_services_cli-rabbitmq-1 Created 
+ Container docker_services_cli-redis-1 Created 
+ Container docker_services_cli-postgresql-1 Created 
+ Container docker_services_cli-redis-1 Starting 
+ Container docker_services_cli-opensearch-1 Starting 
+ Container docker_services_cli-rabbitmq-1 Starting 
+ Container docker_services_cli-postgresql-1 Starting 
+ Container docker_services_cli-postgresql-1 Started 
+ Container docker_services_cli-redis-1 Started 
+ Container docker_services_cli-opensearch-1 Started 
+ Container docker_services_cli-rabbitmq-1 Started 
+============================= test session starts ==============================
+platform linux -- Python 3.14.8, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/invenio-integration-tests/invenio-integration-tests/workdir/tests/invenio-jobs/patched
+configfile: pyproject.toml
+testpaths: tests, invenio_jobs
+plugins: isort-4.0.0, invenio-4.1.1, black-0.6.0, cov-7.1.0, platformdirs-4.16.0, pycodestyle-2.5.0, github-actions-annotate-failures-0.4.3, pydocstyle-2.4.0, flask-1.3.0
+collected 29 items
+
+tests/resources/test_resources.py .s.....s                               [ 27%]
+tests/test_alembic.py .::warning file=workdir/tests/invenio-jobs/patched/.venv/lib/python3.14/site-packages/alembic/config.py,line=572::No path_separator found in configuration; falling back to legacy splitting on spaces/commas for version_locations.  Consider adding path_separator=os to Alembic config.
+                                                  [ 31%]
+tests/test_cli.py ..                                                     [ 37%]
+tests/test_deprecated.py .                                               [ 41%]
+tests/test_invenio_jobs.py ..                                            [ 48%]
+tests/test_services_job_logs.py ...                                      [ 58%]
+tests/test_services_subtasks.py ...........                              [ 96%]
+tests/test_utils.py .                                                    [100%]
+
+=============================== warnings summary ===============================
+tests/test_alembic.py::test_alembic
+  /home/runner/work/invenio-integration-tests/invenio-integration-tests/workdir/tests/invenio-jobs/patched/.venv/lib/python3.14/site-packages/alembic/config.py:572: DeprecationWarning: No path_separator found in configuration; falling back to legacy splitting on spaces/commas for version_locations.  Consider adding path_separator=os to Alembic config.
+    util.warn_deprecated(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /home/runner/work/invenio-integration-tests/invenio-integration-tests/workdir/artifacts/invenio-jobs/patched_junit.xml -
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.8-final-0 ________________
+
+Name                                                                       Stmts   Miss  Cover   Missing
+--------------------------------------------------------------------------------------------------------
+invenio_jobs/__init__.py                                                       3      0   100%
+invenio_jobs/administration/__init__.py                                        0      0   100%
+invenio_jobs/administration/jobs.py                                           87     24    72%   104, 108-114, 118-123, 132-137, 211-214, 229-250
+invenio_jobs/administration/runs.py                                           46     25    46%   34-49, 53-60, 64-65, 69-70
+invenio_jobs/alembic/1f896f6990b8_update_jobs_module_table_names.py           20      5    75%   36-41
+invenio_jobs/alembic/371f4cbcb73d_create_invenio_jobs_branch.py               10      1    90%   23
+invenio_jobs/alembic/9732b5f7609a_change_datetime_types.py                    17      0   100%
+invenio_jobs/alembic/356496a01197_create_invenio_jobs_tables.py               17      2    88%   105-106
+invenio_jobs/alembic/1753948224_add_subtasks_columns_to_jobs_run.py           31      0   100%
+invenio_jobs/alembic/1757597048_add_run_args_column_to_jobs_job_table.py      12      0   100%
+invenio_jobs/alembic/1764848648_add_notification_emails_and_.py               12      0   100%
+invenio_jobs/alembic/1773910810_merge_invenio_jobs_heads.py                   10      0   100%
+invenio_jobs/alembic/1784553083_add_index_on_jobs_run_job_id.py                9      0   100%
+invenio_jobs/api.py                                                            4      0   100%
+invenio_jobs/cli.py                                                          230     50    78%   42, 58-59, 74-75, 86-87, 94-95, 102-104, 184-185, 204-207, 217, 228-231, 261-264, 269-283, 329-330, 341-346, 363-365, 396, 417-423
+invenio_jobs/config.py                                                        32      0   100%
+invenio_jobs/errors.py                                                        11      3    73%   16-18
+invenio_jobs/ext.py                                                           57      1    98%   102
+invenio_jobs/jobs.py                                                          33      4    88%   61-63, 85
+invenio_jobs/logging/__init__.py                                               0      0   100%
+invenio_jobs/logging/celery_signals.py                                        22      8    64%   18-21, 34-41, 50
+invenio_jobs/logging/index_templates/__init__.py                               0      0   100%
+invenio_jobs/logging/index_templates/os-v1/__init__.py                         0      0   100%
+invenio_jobs/logging/index_templates/os-v2/__init__.py                         0      0   100%
+invenio_jobs/logging/jobs.py                                                  64      5    92%   95, 116-118, 122-123
+invenio_jobs/logging/tasks.py                                                  8      2    75%   15-16
+invenio_jobs/models.py                                                       144     14    90%   93-101, 110-112, 263-265
+invenio_jobs/proxies.py                                                       12      0   100%
+invenio_jobs/registry.py                                                      26      5    81%   19, 28-31
+invenio_jobs/resources/__init__.py                                             3      0   100%
+invenio_jobs/resources/config.py                                              57      0   100%
+invenio_jobs/resources/resources.py                                          126     14    89%   44-49, 54-59, 206-213, 233-239, 245-251
+invenio_jobs/services/__init__.py                                              4      0   100%
+invenio_jobs/services/config.py                                               79      0   100%
+invenio_jobs/services/errors.py                                               22      1    95%   64
+invenio_jobs/services/links.py                                                22      0   100%
+invenio_jobs/services/permissions.py                                          25      0   100%
+invenio_jobs/services/results.py                                              98     11    89%   81, 90-93, 118-119, 142-143, 161, 163-164
+invenio_jobs/services/scheduler.py                                            55     31    44%   27-28, 33-35, 55, 62, 66-67, 71-90, 95-102, 109-115
+invenio_jobs/services/schema.py                                              193     13    93%   50-55, 131, 215, 217, 227-228, 387, 422-423
+invenio_jobs/services/services.py                                            254     31    88%   50, 58-62, 89-91, 193-195, 213, 317, 426, 446, 487-501, 506-512, 521, 569, 580, 586-587
+invenio_jobs/services/ui_schema.py                                            19      0   100%
+invenio_jobs/tasks.py                                                         71     27    62%   26, 42-45, 50, 81, 85-102, 104-125, 130, 135, 150-156
+invenio_jobs/utils.py                                                         53     35    34%   19-30, 35-46, 54, 74-179
+invenio_jobs/views.py                                                         14      0   100%
+invenio_jobs/webpack.py                                                        2      0   100%
+--------------------------------------------------------------------------------------------------------
+TOTAL                                                                       2014    312    85%
+=================== 27 passed, 2 skipped, 1 warning in 8.02s ===================
+ Container docker_services_cli-redis-1 Stopping 
+ Container docker_services_cli-opensearch-1 Stopping 
+ Container docker_services_cli-rabbitmq-1 Stopping 
+ Container docker_services_cli-postgresql-1 Stopping 
+ Container docker_services_cli-postgresql-1 Stopped 
+ Container docker_services_cli-postgresql-1 Removing 
+ Container docker_services_cli-redis-1 Stopped 
+ Container docker_services_cli-redis-1 Removing 
+ Container docker_services_cli-postgresql-1 Removed 
+ Container docker_services_cli-redis-1 Removed 
+ Container docker_services_cli-opensearch-1 Stopped 
+ Container docker_services_cli-opensearch-1 Removing 
+ Container docker_services_cli-opensearch-1 Removed 
+ Container docker_services_cli-rabbitmq-1 Stopped 
+ Container docker_services_cli-rabbitmq-1 Removing 
+ Container docker_services_cli-rabbitmq-1 Removed 
+ Network docker_services_cli_default Removing 
+ Network docker_services_cli_default Removed 

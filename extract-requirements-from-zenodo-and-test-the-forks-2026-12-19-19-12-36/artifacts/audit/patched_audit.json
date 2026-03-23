@@ -1,0 +1,2077 @@
+{
+  "dependencies": [
+    {
+      "name": "aiobotocore",
+      "version": "2.26.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "aiohappyeyeballs",
+      "version": "2.7.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "aiohttp",
+      "version": "3.14.5",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "aioitertools",
+      "version": "0.13.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "aiosignal",
+      "version": "1.4.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "alembic",
+      "version": "1.20.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "altcha",
+      "version": "2.6.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "amqp",
+      "version": "5.4.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "aniso8601",
+      "version": "10.0.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "arrow",
+      "version": "1.4.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "asttokens",
+      "version": "3.0.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "attrs",
+      "version": "26.1.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "babel",
+      "version": "2.19.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "babel-edtf",
+      "version": "1.3.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "base32-lib",
+      "version": "1.1.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "beautifulsoup4",
+      "version": "4.15.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "bibtexparser",
+      "version": "1.4.4",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "billiard",
+      "version": "4.3.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "bleach",
+      "version": "6.4.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "blinker",
+      "version": "1.9.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "botocore",
+      "version": "1.41.5",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "brotli",
+      "version": "1.2.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "cachelib",
+      "version": "0.17.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "cairocffi",
+      "version": "1.7.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "cairosvg",
+      "version": "2.9.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "celery",
+      "version": "5.4.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "certifi",
+      "version": "2026.11.20",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "cffi",
+      "version": "2.1.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "citeproc-py",
+      "version": "0.13.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "citeproc-py-styles",
+      "version": "0.2.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "click",
+      "version": "8.5.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "click-default-group",
+      "version": "1.2.4",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "click-didyoumean",
+      "version": "0.3.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "click-plugins",
+      "version": "1.1.1.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "click-repl",
+      "version": "0.4.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "commonmeta-py",
+      "version": "0.323",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "commonmeta-schema",
+      "version": "1.0.14",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "counter-robots",
+      "version": "2025.11",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "cryptography",
+      "version": "51.0.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "cssselect2",
+      "version": "0.10.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "datacite",
+      "version": "1.4.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "dateparser",
+      "version": "1.5.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "dcxml",
+      "version": "0.1.3",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "defusedxml",
+      "version": "0.7.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "deprecated",
+      "version": "3.0.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "dictdiffer",
+      "version": "0.10.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "dnspython",
+      "version": "2.9.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "dojson",
+      "version": "1.7.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "edtf",
+      "version": "5.0.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "elementpath",
+      "version": "5.1.4",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "email-validator",
+      "version": "2.4.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "events",
+      "version": "0.5",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "executing",
+      "version": "2.3.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "faker",
+      "version": "40.83.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "fastjsonschema",
+      "version": "2.22.3",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask",
+      "version": "3.1.3",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask-alembic",
+      "version": "3.1.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask-babel",
+      "version": "4.0.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask-caching",
+      "version": "2.5.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask-celeryext",
+      "version": "0.5.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask-collect-invenio",
+      "version": "1.4.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask-cors",
+      "version": "6.0.5",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask-iiif",
+      "version": "2.1.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask-kvsession-invenio",
+      "version": "1.0.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask-limiter",
+      "version": "4.1.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask-login",
+      "version": "0.6.3",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask-mail",
+      "version": "0.9.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask-menu",
+      "version": "2.0.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask-oauthlib-invenio",
+      "version": "2.0.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask-principal",
+      "version": "0.4.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask-resources",
+      "version": "1.3.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask-restful",
+      "version": "0.3.10",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask-security-invenio",
+      "version": "4.2.5",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask-shell-ipython",
+      "version": "0.5.3",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask-sqlalchemy",
+      "version": "3.1.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask-talisman",
+      "version": "0.8.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask-webpackext",
+      "version": "2.1.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "flask-wtf",
+      "version": "1.3.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "fonttools",
+      "version": "4.69.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "frozenlist",
+      "version": "1.8.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "fsspec",
+      "version": "2026.9.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "ftfy",
+      "version": "6.3.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "furl",
+      "version": "2.1.4",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "future",
+      "version": "1.0.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "geojson",
+      "version": "3.3.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "github3-py",
+      "version": "4.0.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "greenlet",
+      "version": "3.5.6",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "idna",
+      "version": "3.22",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "idutils",
+      "version": "1.7.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "importlib-metadata",
+      "version": "10.2.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "importlib-resources",
+      "version": "7.1.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "infinity",
+      "version": "2.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "intervals",
+      "version": "0.9.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-access",
+      "version": "7.2.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-accounts",
+      "version": "10.1.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-administration",
+      "version": "8.1.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-app",
+      "version": "3.2.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-app-rdm",
+      "version": "15.0.0b10.dev0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-assets",
+      "version": "4.2.10",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-audit-logs",
+      "version": "5.2.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-banners",
+      "version": "9.0.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-base",
+      "version": "2.4.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-cache",
+      "version": "3.0.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-celery",
+      "version": "2.2.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-checks",
+      "version": "13.0.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-collections",
+      "version": "11.0.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-communities",
+      "version": "30.0.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-config",
+      "version": "1.1.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-db",
+      "version": "2.8.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-drafts-resources",
+      "version": "12.0.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-files-rest",
+      "version": "6.3.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-formatter",
+      "version": "5.0.3",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-i18n",
+      "version": "4.0.3",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-indexer",
+      "version": "6.0.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-jobs",
+      "version": "12.0.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-jsonschemas",
+      "version": "2.1.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-logging",
+      "version": "4.3.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-mail",
+      "version": "2.3.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-notifications",
+      "version": "2.0.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-oaiserver",
+      "version": "6.0.3",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-oauth2server",
+      "version": "6.2.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-oauthclient",
+      "version": "9.4.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-pages",
+      "version": "11.0.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-pidstore",
+      "version": "4.0.3",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-previewer",
+      "version": "7.0.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-queues",
+      "version": "1.0.4",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-rdm-records",
+      "version": "38.2.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-records",
+      "version": "6.2.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-records-files",
+      "version": "4.0.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-records-permissions",
+      "version": "4.1.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-records-resources",
+      "version": "11.3.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-records-rest",
+      "version": "6.0.3",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-records-ui",
+      "version": "5.0.3",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-requests",
+      "version": "16.2.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-rest",
+      "version": "4.0.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-s3",
+      "version": "6.1.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-search",
+      "version": "3.1.4",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-search-ui",
+      "version": "6.0.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-sitemap",
+      "version": "1.0.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-stats",
+      "version": "7.1.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-theme",
+      "version": "5.0.3",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-userprofiles",
+      "version": "7.1.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-users-resources",
+      "version": "14.2.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "invenio-vocabularies",
+      "version": "15.0.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "inveniordm-reference-repo",
+      "skip_reason": "Dependency not found on PyPI and could not be audited: inveniordm-reference-repo (0.1.0)",
+      "ecosystem": "python"
+    },
+    {
+      "name": "inveniordm-reference-repo-instance",
+      "skip_reason": "Dependency not found on PyPI and could not be audited: inveniordm-reference-repo-instance (15.0.0b2.dev0)",
+      "ecosystem": "python"
+    },
+    {
+      "name": "iptocc",
+      "version": "3.4.5",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "ipython",
+      "version": "9.19.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "ipython-pygments-lexers",
+      "version": "1.2.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "isbnlib",
+      "version": "3.10.14",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "isbnlib2",
+      "version": "3.11.26",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "itsdangerous",
+      "version": "2.2.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "jedi",
+      "version": "0.20.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "jinja2",
+      "version": "3.1.6",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "jmespath",
+      "version": "1.1.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "jsmin",
+      "version": "3.0.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "jsonpatch",
+      "version": "1.49",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "jsonpointer",
+      "version": "3.12",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "jsonref",
+      "version": "1.1.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "jsonresolver",
+      "version": "0.5.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "jsonschema",
+      "version": "4.26.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "jsonschema-rs",
+      "version": "0.66.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "jupyter-client",
+      "version": "8.10.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "jupyter-core",
+      "version": "5.9.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "jupyterlab-pygments",
+      "version": "0.3.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "kombu",
+      "version": "5.7.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "lazy-importer",
+      "version": "0.1.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "libpass",
+      "version": "1.9.6",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "limits",
+      "version": "5.8.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "luqum",
+      "version": "1.0.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "lxml",
+      "version": "6.2.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "lxml-html-clean",
+      "version": "0.4.8",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "mako",
+      "version": "1.4.3",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "markdown-it-py",
+      "version": "4.4.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "markupsafe",
+      "version": "3.0.4",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "marshmallow",
+      "version": "3.26.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "marshmallow-oneofschema",
+      "version": "3.2.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "marshmallow-utils",
+      "version": "0.15.4",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "matplotlib-inline",
+      "version": "0.2.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "maxminddb",
+      "version": "3.3.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "mdurl",
+      "version": "0.1.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "mistune",
+      "version": "3.4.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "msgpack",
+      "version": "1.2.4",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "multidict",
+      "version": "6.9.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "nameparser",
+      "version": "1.4.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "nbclient",
+      "version": "0.11.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "nbconvert",
+      "version": "7.18.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "nbformat",
+      "version": "5.11.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "nh3",
+      "version": "0.2.22",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "oauthlib",
+      "version": "4.0.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "opensearch-dsl",
+      "version": "2.1.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "opensearch-py",
+      "version": "2.8.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "ordered-set",
+      "version": "4.1.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "orderedmultidict",
+      "version": "1.0.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "pandocfilters",
+      "version": "1.5.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "parso",
+      "version": "0.8.8",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "passlib",
+      "version": "1.9.6",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "pexpect",
+      "version": "4.9.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "pikepdf",
+      "version": "10.18.5",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "pip",
+      "version": "26.3.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "platformdirs",
+      "version": "4.16.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "pluggy",
+      "version": "1.7.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "ply",
+      "version": "3.11",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "polib",
+      "version": "1.2.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "prompt-toolkit",
+      "version": "3.0.53",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "propcache",
+      "version": "0.5.4",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "psutil",
+      "version": "7.2.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "psycopg",
+      "version": "3.3.10",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "psycopg-binary",
+      "version": "3.3.10",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "psycopg2-binary",
+      "version": "2.9.13",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "ptyprocess",
+      "version": "0.7.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "pure-eval",
+      "version": "0.2.4",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "pycountry",
+      "version": "26.2.16",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "pycparser",
+      "version": "3.12",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "pydyf",
+      "version": "0.13.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "pygments",
+      "version": "2.21.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "pyjwt",
+      "version": "2.15.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "pymysql",
+      "version": "1.2.4",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "pynpm",
+      "version": "0.3.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.4",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "pyphen",
+      "version": "0.19.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "python-slugify",
+      "version": "9.2.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "pytz",
+      "version": "2026.6",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "pywebpack",
+      "version": "2.4.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "pyyaml",
+      "version": "6.0.5",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "pyzmq",
+      "version": "27.3.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "rdflib",
+      "version": "7.6.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "redis",
+      "version": "8.2.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "referencing",
+      "version": "0.37.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "regex",
+      "version": "2026.12.19",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "requests",
+      "version": "2.34.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "requests-oauthlib",
+      "version": "2.0.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "requests-toolbelt",
+      "version": "1.0.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "rich",
+      "version": "15.0.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "rich-click",
+      "version": "1.9.9",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "rpds-py",
+      "version": "2026.9.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "s3fs",
+      "version": "2026.9.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "simplejson",
+      "version": "4.3.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "simplekv",
+      "version": "0.14.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "six",
+      "version": "1.17.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "soupsieve",
+      "version": "4.1.6",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "sparqlwrapper",
+      "version": "2.0.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "speaklater",
+      "version": "1.3",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "sqlalchemy",
+      "version": "2.0.59",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "sqlalchemy-continuum",
+      "version": "1.5.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "sqlalchemy-utils",
+      "version": "0.41.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "stack-data",
+      "version": "0.6.3",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "text-unidecode",
+      "version": "1.3",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "tinycss2",
+      "version": "1.5.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "tinyhtml5",
+      "version": "2.1.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "tornado",
+      "version": "6.6.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "traitlets",
+      "version": "5.16.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "turbohtml",
+      "version": "1.17.5",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "tzlocal",
+      "version": "5.4.5",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "ua-parser",
+      "version": "1.0.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "ua-parser-builtins",
+      "version": "202610",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "uritemplate",
+      "version": "4.2.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "uritools",
+      "version": "7.0.3",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "uwsgi",
+      "version": "2.0.31",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "uwsgi-tools",
+      "version": "1.1.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "uwsgitop",
+      "version": "0.12",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "validators",
+      "version": "0.36.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "vine",
+      "version": "5.1.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "wand",
+      "version": "0.6.13",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "watchdog",
+      "version": "7.1.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "wcwidth",
+      "version": "0.9.6",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "weasyprint",
+      "version": "70.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "webargs",
+      "version": "8.7.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "webencodings",
+      "version": "0.6.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "werkzeug",
+      "version": "3.1.9",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "wrapt",
+      "version": "1.17.3",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "wtforms",
+      "version": "3.3.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "wtforms-alchemy",
+      "version": "0.19.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "wtforms-components",
+      "version": "0.12.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "xmlschema",
+      "version": "4.3.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "xmltodict",
+      "version": "0.12.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "yarl",
+      "version": "1.25.1",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "zipp",
+      "version": "4.1.2",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "zipstream-ng",
+      "version": "1.9.3",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "zopfli",
+      "version": "0.4.3",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "zstandard",
+      "version": "0.26.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "zxcvbn",
+      "version": "4.5.0",
+      "vulns": [],
+      "ecosystem": "python"
+    },
+    {
+      "name": "chart.js",
+      "version": "1.1.1",
+      "ecosystem": "javascript",
+      "vulns": [
+        {
+          "id": "GHSA-h68q-55jf-x68w",
+          "aliases": [
+            "CVE-2020-7746"
+          ],
+          "fix_versions": [
+            ">=2.9.4"
+          ],
+          "description": "Prototype pollution in chart.js",
+          "severity": "high"
+        }
+      ]
+    },
+    {
+      "name": "morris.js",
+      "version": "0.5.0",
+      "ecosystem": "javascript",
+      "vulns": [
+        {
+          "id": "GHSA-fwx5-5fqj-jv98",
+          "aliases": [
+            "CVE-2017-16022"
+          ],
+          "fix_versions": [],
+          "description": "Cross-Site Scripting in morris.js",
+          "severity": "moderate"
+        }
+      ]
+    },
+    {
+      "name": "bootstrap",
+      "version": "3.4.1",
+      "ecosystem": "javascript",
+      "vulns": [
+        {
+          "id": "GHSA-vxmc-5x29-h64v",
+          "aliases": [
+            "CVE-2024-6485"
+          ],
+          "fix_versions": [],
+          "description": "Bootstrap Cross-Site Scripting (XSS) vulnerability for data-* attributes",
+          "severity": "moderate"
+        },
+        {
+          "id": "GHSA-q58r-hwc8-rm9j",
+          "aliases": [
+            "CVE-2025-1647"
+          ],
+          "fix_versions": [],
+          "description": "Bootstrap Vulnerable to Cross-Site Scripting in its Popover and Tooltip Components",
+          "severity": "moderate"
+        }
+      ]
+    },
+    {
+      "name": "tmp",
+      "version": "0.0.33",
+      "ecosystem": "javascript",
+      "vulns": [
+        {
+          "id": "GHSA-52f5-9888-hmc6",
+          "aliases": [
+            "CVE-2025-54798"
+          ],
+          "fix_versions": [
+            ">=0.2.4"
+          ],
+          "description": "tmp allows arbitrary temporary file / directory write via symbolic link `dir` parameter",
+          "severity": "low"
+        },
+        {
+          "id": "GHSA-ph9p-34f9-6g65",
+          "aliases": [
+            "CVE-2026-44705"
+          ],
+          "fix_versions": [
+            ">=0.2.6"
+          ],
+          "description": "tmp has Path Traversal via unsanitized prefix/postfix that enables directory escape",
+          "severity": "high"
+        }
+      ]
+    },
+    {
+      "name": "nanoid",
+      "version": "4.0.2",
+      "ecosystem": "javascript",
+      "vulns": [
+        {
+          "id": "GHSA-mwcw-c2x4-8c55",
+          "aliases": [
+            "CVE-2024-55565"
+          ],
+          "fix_versions": [
+            ">=5.0.9"
+          ],
+          "description": "Predictable results in nanoid generation when given non-integer values",
+          "severity": "moderate"
+        },
+        {
+          "id": "GHSA-28wg-ghj8-5hjv",
+          "aliases": [
+            "CVE-2026-67214"
+          ],
+          "fix_versions": [
+            ">=5.1.16"
+          ],
+          "description": "nanoid: non-secure generators can loop indefinitely with negative size",
+          "severity": "high"
+        },
+        {
+          "id": "GHSA-2v37-7h3g-55p8",
+          "aliases": [
+            "CVE-2026-67213"
+          ],
+          "fix_versions": [
+            ">=5.1.6"
+          ],
+          "description": "nanoid: custom generators can loop indefinitely when size is zero",
+          "severity": "high"
+        },
+        {
+          "id": "GHSA-xwg4-73v4-xw9w",
+          "aliases": [
+            "CVE-2026-73086"
+          ],
+          "fix_versions": [
+            ">=5.1.11"
+          ],
+          "description": "nanoid: Integer Overflow or Wraparound",
+          "severity": "high"
+        }
+      ]
+    },
+    {
+      "name": "elliptic",
+      "version": "6.6.1",
+      "ecosystem": "javascript",
+      "vulns": [
+        {
+          "id": "GHSA-848j-6mx2-7j84",
+          "aliases": [
+            "CVE-2025-14505"
+          ],
+          "fix_versions": [],
+          "description": "Elliptic Uses a Cryptographic Primitive with a Risky Implementation",
+          "severity": "low"
+        }
+      ]
+    },
+    {
+      "name": "serialize-javascript",
+      "version": "6.0.2",
+      "ecosystem": "javascript",
+      "vulns": [
+        {
+          "id": "GHSA-5c6j-r48x-rmvq",
+          "aliases": [],
+          "fix_versions": [
+            ">=7.0.3"
+          ],
+          "description": "Serialize JavaScript is Vulnerable to RCE via RegExp.flags and Date.prototype.toISOString()",
+          "severity": "high"
+        },
+        {
+          "id": "GHSA-qj8w-gfj5-8c6v",
+          "aliases": [
+            "CVE-2026-34043"
+          ],
+          "fix_versions": [
+            ">=7.0.5"
+          ],
+          "description": "Serialize JavaScript has CPU Exhaustion Denial of Service via crafted array-like objects",
+          "severity": "moderate"
+        },
+        {
+          "id": "GHSA-m5mm-p8h7-m29v",
+          "aliases": [
+            "CVE-2026-115897"
+          ],
+          "fix_versions": [
+            ">=7.1.3"
+          ],
+          "description": "Serialize JavaScript: Cross-site scripting (XSS) via unescaped </script at the end of a serialized function body",
+          "severity": "low"
+        }
+      ]
+    },
+    {
+      "name": "decode-uri-component",
+      "version": "0.2.2",
+      "ecosystem": "javascript",
+      "vulns": [
+        {
+          "id": "GHSA-vcc3-ghjq-m6fr",
+          "aliases": [
+            "CVE-2026-45822"
+          ],
+          "fix_versions": [
+            ">=0.5.0"
+          ],
+          "description": "decode-uri-component: Denial of service via exponential decoding of malformed percent-encoded input",
+          "severity": "moderate"
+        },
+        {
+          "id": "GHSA-qr28-fpjm-wq7f",
+          "aliases": [
+            "CVE-2026-118664"
+          ],
+          "fix_versions": [
+            ">=0.5.1"
+          ],
+          "description": "decode-uri-component vulnerable to denial of service via quadratic replacement of percent-encoded runs",
+          "severity": "high"
+        }
+      ]
+    },
+    {
+      "name": "i18next",
+      "version": "20.6.1",
+      "ecosystem": "javascript",
+      "vulns": [
+        {
+          "id": "GHSA-6jcc-5g8w-32mx",
+          "aliases": [
+            "CVE-2026-63402"
+          ],
+          "fix_versions": [
+            ">=26.3.4"
+          ],
+          "description": "i18next deepExtend recurses into inherited built-ins, allowing corruption of shared built-in objects (DoS)",
+          "severity": "moderate"
+        }
+      ]
+    },
+    {
+      "name": "webpack-dev-middleware",
+      "version": "6.1.3",
+      "ecosystem": "javascript",
+      "vulns": [
+        {
+          "id": "GHSA-g84c-rxfj-3j2c",
+          "aliases": [
+            "CVE-2026-76844"
+          ],
+          "fix_versions": [
+            ">=7.4.6"
+          ],
+          "description": "webpack-dev-middleware vulnerable to Path Traversal via non-slash-terminated publicPath",
+          "severity": "high"
+        }
+      ]
+    },
+    {
+      "name": "glob",
+      "version": "7.2.3",
+      "ecosystem": "javascript",
+      "vulns": [
+        {
+          "id": "GHSA-c6wh-w8c3-cv3g",
+          "aliases": [
+            "CVE-2026-144291"
+          ],
+          "fix_versions": [
+            ">=14.0.6"
+          ],
+          "description": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
+          "severity": "moderate"
+        }
+      ]
+    },
+    {
+      "name": "css-what",
+      "version": "6.2.2",
+      "ecosystem": "javascript",
+      "vulns": [
+        {
+          "id": "GHSA-4x64-245j-54h4",
+          "aliases": [
+            "CVE-2026-141401"
+          ],
+          "fix_versions": [
+            ">=8.1.0"
+          ],
+          "description": "css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)",
+          "severity": "moderate"
+        },
+        {
+          "id": "GHSA-2xp8-p559-r942",
+          "aliases": [
+            "CVE-2026-141400"
+          ],
+          "fix_versions": [
+            ">=8.1.0"
+          ],
+          "description": "css-what: Deeply nested selectors overflow the parser call stack",
+          "severity": "moderate"
+        },
+        {
+          "id": "GHSA-9j36-46c5-8qff",
+          "aliases": [
+            "CVE-2026-141399"
+          ],
+          "fix_versions": [
+            ">=8.1.0"
+          ],
+          "description": "css-what: Serializing deeply nested selector ASTs exhausts the call stack",
+          "severity": "moderate"
+        }
+      ]
+    },
+    {
+      "name": "semver",
+      "version": "7.7.4",
+      "ecosystem": "javascript",
+      "vulns": [
+        {
+          "id": "GHSA-rfgr-cjwv-66j6",
+          "aliases": [
+            "CVE-2026-137201"
+          ],
+          "fix_versions": [
+            ">=7.8.6"
+          ],
+          "description": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+          "severity": "moderate"
+        }
+      ]
+    }
+  ],
+  "fixes": []
+}

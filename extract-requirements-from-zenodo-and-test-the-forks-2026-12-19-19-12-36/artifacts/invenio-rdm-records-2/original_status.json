@@ -1,0 +1,241 @@
+{
+  "dependencies": [],
+  "package": {
+    "github_entry": {
+      "_extra": {},
+      "default_branch": null,
+      "exclude": [
+        "invenio-xrootd",
+        "invenio-swh"
+      ],
+      "extras": [
+        "tests",
+        "opensearch2",
+        "s3",
+        "devs",
+        "s3fs",
+        "oaipmh",
+        "rdf",
+        "sparql",
+        "postgresql",
+        "admin"
+      ],
+      "freeze": [
+        "setuptools<82.0.0"
+      ],
+      "include": [
+        "invenio-.*",
+        "pytest-invenio",
+        "citeproc-py-styles"
+      ],
+      "install": [],
+      "org": "inveniosoftware",
+      "package_map": {},
+      "slow_packages": {
+        "invenio-rdm-records": [
+          "tests/resources/test_iiif_image_api.py",
+          "tests/resources/test_resources_review.py",
+          "tests/services/test_rdm_service.py"
+        ]
+      },
+      "test": [
+        "./run-tests.sh"
+      ]
+    },
+    "patched_reference": {
+      "actual_version": "38.2.0",
+      "base": null,
+      "branch": null,
+      "commit": "ec6a0308302d12e0ab16e1edf5da1f35e2f2ea71",
+      "commits_from_version": [],
+      "org": "inveniosoftware",
+      "package": "invenio-rdm-records",
+      "pr": null,
+      "pr_info": null,
+      "repo": "invenio-rdm-records"
+    },
+    "patches": [
+      {
+        "actual_version": "32.2.0",
+        "base": "v32.2.0",
+        "branch": "oarepo-feature-configurable-service-resource-from-32.2.0",
+        "commit": "854c9db9e5a3444d9b49a517741db41231e0f620",
+        "commits_from_version": null,
+        "org": "oarepo",
+        "package": "invenio-rdm-records",
+        "pr": null,
+        "pr_info": {
+          "commits": [
+            "5cebcf8704498dfc37f4f92f49328f5eea36b5bd",
+            "854c9db9e5a3444d9b49a517741db41231e0f620"
+          ],
+          "source_branch": "oarepo-feature-configurable-service-resource-from-32.2.0",
+          "source_org": "oarepo",
+          "source_repo": "invenio-rdm-records"
+        },
+        "repo": "invenio-rdm-records",
+        "versions": [
+          {
+            "operator": ">=",
+            "version": "32.2.0"
+          }
+        ]
+      },
+      {
+        "actual_version": "37.0.3",
+        "base": "v37.0.3",
+        "branch": "oarepo-feature-review-before-doi-assign-from-37.0.3",
+        "commit": "ff1aa50ca76e8b9845c7ad96c52b3b7a7e25b086",
+        "commits_from_version": null,
+        "org": "oarepo",
+        "package": "invenio-rdm-records",
+        "pr": null,
+        "pr_info": {
+          "commits": [
+            "ff1aa50ca76e8b9845c7ad96c52b3b7a7e25b086"
+          ],
+          "source_branch": "oarepo-feature-review-before-doi-assign-from-37.0.3",
+          "source_org": "oarepo",
+          "source_repo": "invenio-rdm-records"
+        },
+        "repo": "invenio-rdm-records",
+        "versions": [
+          {
+            "operator": ">=",
+            "version": "37.0.3"
+          }
+        ]
+      },
+      {
+        "actual_version": "37.0.3",
+        "base": "v37.0.3",
+        "branch": "oarepo-feature-file-modification-uppy-from-37.0.3",
+        "commit": "70d6397ec7fb180b95bd4b14906aaf82a3ec42fb",
+        "commits_from_version": null,
+        "org": "oarepo",
+        "package": "invenio-rdm-records",
+        "pr": null,
+        "pr_info": {
+          "commits": [
+            "70d6397ec7fb180b95bd4b14906aaf82a3ec42fb"
+          ],
+          "source_branch": "oarepo-feature-file-modification-uppy-from-37.0.3",
+          "source_org": "oarepo",
+          "source_repo": "invenio-rdm-records"
+        },
+        "repo": "invenio-rdm-records",
+        "versions": [
+          {
+            "operator": ">=",
+            "version": "37.0.3"
+          }
+        ]
+      },
+      {
+        "actual_version": "19.5.4",
+        "base": "v19.5.4",
+        "branch": "oarepo-feature-kwargs",
+        "commit": "6591fdb83eaaa71a1e415c84e1686366711d6e65",
+        "commits_from_version": null,
+        "org": "oarepo",
+        "package": "invenio-rdm-records",
+        "pr": null,
+        "pr_info": {
+          "commits": [
+            "6591fdb83eaaa71a1e415c84e1686366711d6e65"
+          ],
+          "source_branch": "oarepo-feature-kwargs",
+          "source_org": "oarepo",
+          "source_repo": "invenio-rdm-records"
+        },
+        "repo": "invenio-rdm-records",
+        "versions": []
+      },
+      {
+        "actual_version": "19.5.4",
+        "base": "v19.5.4",
+        "branch": "oarepo-feature-pids-component-permission-check-args",
+        "commit": "1bc15caf62fec864d1cd099439bb39ceb3d26d05",
+        "commits_from_version": null,
+        "org": "oarepo",
+        "package": "invenio-rdm-records",
+        "pr": null,
+        "pr_info": {
+          "commits": [
+            "1bc15caf62fec864d1cd099439bb39ceb3d26d05"
+          ],
+          "source_branch": "oarepo-feature-pids-component-permission-check-args",
+          "source_org": "oarepo",
+          "source_repo": "invenio-rdm-records"
+        },
+        "repo": "invenio-rdm-records",
+        "versions": []
+      },
+      {
+        "actual_version": "22.7.3",
+        "base": "v22.7.3",
+        "branch": "oarepo-feature-review-service-components",
+        "commit": "5891ed4256866bf61afec4dea60e56e689c39fd1",
+        "commits_from_version": null,
+        "org": "oarepo",
+        "package": "invenio-rdm-records",
+        "pr": null,
+        "pr_info": {
+          "commits": [
+            "5891ed4256866bf61afec4dea60e56e689c39fd1"
+          ],
+          "source_branch": "oarepo-feature-review-service-components",
+          "source_org": "oarepo",
+          "source_repo": "invenio-rdm-records"
+        },
+        "repo": "invenio-rdm-records",
+        "versions": []
+      },
+      {
+        "actual_version": "32.0.0",
+        "base": "v32.0.0",
+        "branch": "oarepo-feature-quota-drop-parent-fk",
+        "commit": "8f8f15f732ce86704a56b63271dbb6257536044e",
+        "commits_from_version": null,
+        "org": "oarepo",
+        "package": "invenio-rdm-records",
+        "pr": null,
+        "pr_info": {
+          "commits": [
+            "8f8f15f732ce86704a56b63271dbb6257536044e"
+          ],
+          "source_branch": "oarepo-feature-quota-drop-parent-fk",
+          "source_org": "oarepo",
+          "source_repo": "invenio-rdm-records"
+        },
+        "repo": "invenio-rdm-records",
+        "versions": []
+      }
+    ],
+    "reference": {
+      "actual_version": "38.2.0",
+      "base": null,
+      "branch": "v38.2.0",
+      "commit": "ec6a0308302d12e0ab16e1edf5da1f35e2f2ea71",
+      "commits_from_version": [],
+      "org": "inveniosoftware",
+      "package": "invenio-rdm-records",
+      "pr": null,
+      "pr_info": null,
+      "repo": "invenio-rdm-records"
+    },
+    "unpatched_reference": {
+      "actual_version": "38.2.0",
+      "base": null,
+      "branch": null,
+      "commit": "ec6a0308302d12e0ab16e1edf5da1f35e2f2ea71",
+      "commits_from_version": [],
+      "org": "inveniosoftware",
+      "package": "invenio-rdm-records",
+      "pr": null,
+      "pr_info": null,
+      "repo": "invenio-rdm-records"
+    }
+  },
+  "status": "failed"
+}
