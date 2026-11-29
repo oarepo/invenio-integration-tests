@@ -1,5 +1,6 @@
 """Tests for version propagation logic."""
 
+import pytest
 from packaging.version import Version
 
 from invenio_integration_tests.versioning import (
@@ -197,6 +198,21 @@ def test_propagate_with_local_minor_incremented():
     # Minor increased by 1, so oarepo minor increases by 1 (2->3)
     # Micro decreased from 5 to 0, so oarepo micro set to 0
     assert str(result) == "1.3.0+1.rdm.12.1.0"
+
+
+@pytest.mark.parametrize(
+    ("app_rdm", "expected"),
+    [
+        ("13.0.0", "2.0.0+1.rdm.13.0.0"),
+        ("13.0.0rc1", "2.0.0rc1+1.rdm.13.0.0rc1"),
+    ],
+)
+def test_propagate_with_local_major_incremented_resets_minor_micro(app_rdm, expected):
+    """Test that an app_rdm major bump bumps oarepo major instead of moving it backwards."""
+    oarepo = Version("1.2.3+1.rdm.12.1.4")
+    result = propagate_version(oarepo, Version(app_rdm))
+    assert str(result) == expected
+    assert result > oarepo
 
 
 def test_propagate_with_local_dev_incremented():

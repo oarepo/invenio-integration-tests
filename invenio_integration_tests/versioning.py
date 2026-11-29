@@ -41,8 +41,9 @@ def propagate_version(oarepo_version: Version, app_rdm_version: Version) -> Vers
     Rules:
     - If local version exists with rdm tracking:
       1. Extract the previous rdm version
-      2. Compare fields (minor, micro, a, b, rc, dev) between previous and current app_rdm
-      3. For minor/micro: if increased, increase oarepo by same amount; if decreased, set to app_rdm value
+      2. Compare fields (major, minor, micro, a, b, rc, dev) between previous and current app_rdm
+      3. If major increased, increase oarepo major by same amount and reset minor/micro to 0;
+         otherwise for minor/micro: if increased, increase oarepo by same amount; if decreased, set to app_rdm value
       4. For a/b/rc/dev: set to the same value as in app_rdm
       5. If any field changed, set ordinal to 1; otherwise increment ordinal
 
@@ -77,25 +78,33 @@ def propagate_version(oarepo_version: Version, app_rdm_version: Version) -> Vers
         # Compare previous rdm version with current app_rdm_version
         # Check what changed and propagate those changes
 
-        # Check minor version change
-        if app_rdm_version.minor > prev_rdm_version.minor:
-            # Minor increased - increase oarepo by same amount
-            minor += app_rdm_version.minor - prev_rdm_version.minor
+        if app_rdm_version.major > prev_rdm_version.major:
+            # Major increased - increase oarepo by same amount and reset minor/micro,
+            # otherwise the minor/micro rules below would move oarepo backwards
+            major += app_rdm_version.major - prev_rdm_version.major
+            minor = 0
+            micro = 0
             has_changes = True
-        elif app_rdm_version.minor < prev_rdm_version.minor:
-            # Minor decreased - set to app_rdm value
-            minor = app_rdm_version.minor
-            has_changes = True
+        else:
+            # Check minor version change
+            if app_rdm_version.minor > prev_rdm_version.minor:
+                # Minor increased - increase oarepo by same amount
+                minor += app_rdm_version.minor - prev_rdm_version.minor
+                has_changes = True
+            elif app_rdm_version.minor < prev_rdm_version.minor:
+                # Minor decreased - set to app_rdm value
+                minor = app_rdm_version.minor
+                has_changes = True
 
-        # Check micro version change
-        if app_rdm_version.micro > prev_rdm_version.micro:
-            # Micro increased - increase oarepo by same amount
-            micro += app_rdm_version.micro - prev_rdm_version.micro
-            has_changes = True
-        elif app_rdm_version.micro < prev_rdm_version.micro:
-            # Micro decreased - set to app_rdm value
-            micro = app_rdm_version.micro
-            has_changes = True
+            # Check micro version change
+            if app_rdm_version.micro > prev_rdm_version.micro:
+                # Micro increased - increase oarepo by same amount
+                micro += app_rdm_version.micro - prev_rdm_version.micro
+                has_changes = True
+            elif app_rdm_version.micro < prev_rdm_version.micro:
+                # Micro decreased - set to app_rdm value
+                micro = app_rdm_version.micro
+                has_changes = True
 
         # Handle pre-release (a/b/rc) independently
         app_pre = app_rdm_version.pre
