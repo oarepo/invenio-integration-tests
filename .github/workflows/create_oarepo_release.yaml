@@ -21,6 +21,13 @@ on:
         description: Python version
         required: true
         default: "3.14.8"
+      pytest-opts:
+        description: |
+          Extra pytest options per tested package, space separated "package:options" items.
+          Quote options containing spaces, e.g. invenio-records:-x oarepo-runtime:"-k foo -v"
+        required: false
+        type: string
+        default: ""
 
 env:
   PYTHON_VERSION: ${{ github.event.inputs.python || '3.14.8' }}
@@ -81,6 +88,7 @@ jobs:
       skip-tests: false
       # e2e: oarepo/invenio-e2e@main
       ignore-uv-lock: true
+      pytest-opts: ${{ inputs.pytest-opts }}
 
   upload_patches_to_pypi:
     needs: run_invenio_testrig
