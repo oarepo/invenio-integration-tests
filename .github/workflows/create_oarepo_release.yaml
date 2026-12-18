@@ -32,7 +32,7 @@ on:
 env:
   PYTHON_VERSION: ${{ github.event.inputs.python || '3.14.8' }}
   REFERENCE_REPO: "oarepo/inveniordm-reference-repo@v14.0"
-  IGNORED_DEPENDENCIES: latest-build,latest-build-instance,pywin32,coverage,pytest,pytest-cov,pytest-flask,pytest-github-actions-annotate-failures,pytest-invenio,pytest-isort,pytest-pycodestyle,pytest-pydocstyle,faker,selenium,docker,docker-services-cli,check-manifest,isort,pycodestyle,pydocstyle,ruff,types-beautifulsoup4,types-certifi,types-dateparser,types-html5lib,types-pyyaml,types-urllib3,types-webencodings,types-xmltodict,mypy-extensions,build,pyproject-hooks,setuptools,distlib,cookiecutter,invenio-cli,ipython,ipython-pygments-lexers,pdbpp,fancycompleter,pyreadline3,pyrepl,flask-debugtoolbar,flask-shell-ipython,pipenv,pipfile,virtualenv,jupyter-client,jupyter-core,jupyterlab-pygments,nbclient,nbconvert,nbformat,pywin32,watchdog,inveniordm-reference-repo,inveniordm-reference-repo-instance
+  IGNORED_DEPENDENCIES: latest-build,latest-build-instance,invenio-cli,faker,flask-shell-ipython,ipython,ipython-pygments-lexers,nbconvert,nbformat,nbclient,jupyter-client,jupyter-core,jupyterlab-pygments,watchdog,types-beautifulsoup4,types-dateparser,types-html5lib,types-pyyaml,types-webencodings,types-xmltodict
 permissions:
   id-token: write
   contents: write
