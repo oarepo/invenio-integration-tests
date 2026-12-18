@@ -14,6 +14,7 @@ import click
 import tomli_w
 from invenio_testrig.config import Config
 from invenio_testrig.utils import extra_data
+from packaging.utils import canonicalize_name
 from packaging.version import Version
 
 from .entrypoints import apply_entrypoint_patches
@@ -517,9 +518,37 @@ __version__ = "{oarepo_version}"
     for pkg_name, pkg_info in extra_data(config.user)["found_distributions"].items():
         dependencies[pkg_name] = pkg_info["full_version"]
 
-    if ignored_dependencies:
-        for dep in ignored_dependencies.split(","):
-            dependencies.pop(dep, None)
+    ignored = {canonicalize_name(dep) for dep in (ignored_dependencies or "").split(",") if dep}
+    dependencies = {
+        pkg_name: version
+        for pkg_name, version in dependencies.items()
+        if canonicalize_name(pkg_name) not in ignored
+    }
+
+    # drop also what only the ignored packages pulled in (e.g. cookiecutter's binaryornot):
+    # keep just the packages reachable from the seed repository's runtime dependencies
+    graph = getattr(config.runtime, "dependency_graph", None)
+    root = getattr(config.runtime, "root_package", None)
+    if graph and root:
+        reachable: set[str] = set()
+        stack = list(graph.get(root, []))
+        while stack:
+            pkg = stack.pop()
+            if pkg in reachable or pkg in ignored:
+                continue
+            reachable.add(pkg)
+            stack.extend(graph.get(pkg, []))
+        orphans = sorted(p for p in dependencies if canonicalize_name(p) not in reachable)
+        if orphans:
+            click.secho(f"Dropping packages needed only by ignored ones: {', '.join(orphans)}", fg="yellow")
+        for pkg in orphans:
+            del dependencies[pkg]
+    else:
+        click.secho(
+            "No dependency graph in the runtime config (no uv.lock or old invenio-testrig), "
+            "dependencies of the ignored packages are kept",
+            fg="yellow",
+        )
 
     pyproject["project"]["dependencies"] = [
         f"{pkg_name}=={version}; {dependency_markers[pkg_name]}"
