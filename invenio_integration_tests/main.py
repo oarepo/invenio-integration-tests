@@ -19,6 +19,7 @@ from packaging.version import Version
 
 from .entrypoints import apply_entrypoint_patches
 from .pypi import GitLabPyPIClient, PyPIClient
+from .react_dependencies import merge_webpack_dependencies, write_react_dependencies
 from .versioning import propagate_version
 
 CESNET_GITLAB_PYPI_URL = os.environ.get(
@@ -505,6 +506,22 @@ def update_oarepo(workdir: Path, ignored_dependencies: str | None):
 __version__ = "{oarepo_version}"
 """.strip()
     )
+
+    # regenerate oarepo/react-dependencies.json from the webpack bundles of the seed repository
+    webpack_dependencies = getattr(config.runtime, "webpack_dependencies", None)
+    if webpack_dependencies:
+        react_dependencies, warnings = merge_webpack_dependencies(webpack_dependencies)
+        for warning in warnings:
+            click.secho(warning, fg="yellow")
+        write_react_dependencies(
+            oarepo_path / "oarepo" / "react-dependencies.json", react_dependencies
+        )
+    else:
+        click.secho(
+            "No webpack dependencies in the runtime config (old invenio-testrig?), "
+            "keeping oarepo/react-dependencies.json unchanged",
+            fg="yellow",
+        )
 
     # load dependency markers from the integration-tests-config.json
     integration_tests_config_path = workdir / "integration-tests-config.json"
